@@ -4,12 +4,12 @@
  "description": "[NeurIPS26] Scaling Multi-Teacher Distillation for Digital Pathology",
  "language": "Python",
  "archived": false,
- "star_count": 13,
- "generated_at": "2026-11-16T12:44:29+00:00",
+ "star_count": 14,
+ "generated_at": "2026-11-23T14:37:49+00:00",
  "error": null,
- "stargazers": 13,
- "with_location": 8,
- "located": 8,
+ "stargazers": 14,
+ "with_location": 9,
+ "located": 9,
  "places": [
   {
    "lat": 48.853,
@@ -30,6 +30,13 @@
    "lon": -122.16,
    "label": "Palo Alto, United States",
    "country": "US",
+   "count": 1
+  },
+  {
+   "lat": 45.503,
+   "lon": -73.57,
+   "label": "Montreal, Canada",
+   "country": "CA",
    "count": 1
   },
   {
@@ -72,6 +79,11 @@
    "count": 2
   },
   {
+   "code": "CA",
+   "name": "Canada",
+   "count": 1
+  },
+  {
    "code": "CN",
    "name": "China",
    "count": 1
@@ -89,7 +101,7 @@
   ],
   [
    "2026-11",
-   13
+   14
   ]
  ]
 }

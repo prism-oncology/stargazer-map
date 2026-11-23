@@ -4,12 +4,12 @@
  "description": "Graph-based foundation model for spatial transcriptomics data. Zero-shot spatial domain inference, batch-effect correction, and many other features.",
  "language": "Python",
  "archived": false,
- "star_count": 165,
- "generated_at": "2026-11-16T12:44:29+00:00",
+ "star_count": 167,
+ "generated_at": "2026-11-23T14:37:49+00:00",
  "error": null,
- "stargazers": 165,
- "with_location": 91,
- "located": 88,
+ "stargazers": 167,
+ "with_location": 92,
+ "located": 89,
  "places": [
   {
    "lat": 39.906,
@@ -140,6 +140,13 @@
    "lon": -97.747,
    "label": "Austin, United States",
    "country": "US",
+   "count": 1
+  },
+  {
+   "lat": 43.884,
+   "lon": 125.318,
+   "label": "Changchun City, China",
+   "country": "CN",
    "count": 1
   },
   {
@@ -431,7 +438,7 @@
   {
    "code": "CN",
    "name": "China",
-   "count": 24
+   "count": 25
   },
   {
    "code": "US",
@@ -641,7 +648,7 @@
   ],
   [
    "2026-11",
-   165
+   167
   ]
  ]
 }

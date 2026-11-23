@@ -2,10 +2,10 @@
  "repo": "_all",
  "url": "https://github.com/prism-oncology",
  "description": "Unique stargazers across all prism-oncology repositories",
- "generated_at": "2026-11-16T12:44:29+00:00",
- "stargazers": 479,
- "with_location": 256,
- "located": 252,
+ "generated_at": "2026-11-23T14:37:49+00:00",
+ "stargazers": 482,
+ "with_location": 258,
+ "located": 254,
  "places": [
   {
    "lat": 48.853,
@@ -224,6 +224,13 @@
    "country_only": true
   },
   {
+   "lat": 45.503,
+   "lon": -73.57,
+   "label": "Montreal, Canada",
+   "country": "CA",
+   "count": 2
+  },
+  {
    "lat": 47.558,
    "lon": 7.588,
    "label": "Basel, Switzerland",
@@ -306,6 +313,13 @@
    "lon": -97.747,
    "label": "Austin, United States",
    "country": "US",
+   "count": 1
+  },
+  {
+   "lat": 43.884,
+   "lon": 125.318,
+   "label": "Changchun City, China",
+   "country": "CN",
    "count": 1
   },
   {
@@ -861,8 +875,8 @@
    "count": 1
   },
   {
-   "lat": 25.097,
-   "lon": 121.515,
+   "lat": 25.038,
+   "lon": 121.564,
    "label": "Taipei, Taiwan",
    "country": "TW",
    "count": 1
@@ -879,13 +893,6 @@
    "lon": 127.029,
    "label": "Suwon-si, South Korea",
    "country": "KR",
-   "count": 1
-  },
-  {
-   "lat": 45.503,
-   "lon": -73.57,
-   "label": "Montreal, Canada",
-   "country": "CA",
    "count": 1
   },
   {
@@ -926,7 +933,7 @@
   {
    "code": "CN",
    "name": "China",
-   "count": 38
+   "count": 39
   },
   {
    "code": "DE",
@@ -964,13 +971,13 @@
    "count": 5
   },
   {
-   "code": "IT",
-   "name": "Italy",
-   "count": 4
-  },
-  {
    "code": "CA",
    "name": "Canada",
+   "count": 5
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
    "count": 4
   },
   {

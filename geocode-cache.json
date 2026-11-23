@@ -215,6 +215,14 @@
   "country_code": "GB",
   "level": "city"
  },
+ "changchun": {
+  "lat": 43.884,
+  "lon": 125.318,
+  "label": "Changchun City, China",
+  "country": "China",
+  "country_code": "CN",
+  "level": "city"
+ },
  "changsha": {
   "lat": 28.145,
   "lon": 113.238,
@@ -776,6 +784,14 @@
   "country_code": "IT",
   "level": "city"
  },
+ "montreal": {
+  "lat": 45.503,
+  "lon": -73.57,
+  "label": "Montreal, Canada",
+  "country": "Canada",
+  "country_code": "CA",
+  "level": "city"
+ },
  "montreal, qc, canada": {
   "lat": 45.503,
   "lon": -73.57,
@@ -1217,6 +1233,14 @@
   "country": "Taiwan",
   "country_code": "TW",
   "level": "recreation_ground"
+ },
+ "taipei": {
+  "lat": 25.038,
+  "lon": 121.564,
+  "label": "Taipei, Taiwan",
+  "country": "Taiwan",
+  "country_code": "TW",
+  "level": "city"
  },
  "tianjin": {
   "lat": 39.303,

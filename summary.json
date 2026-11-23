@@ -1,7 +1,7 @@
 {
  "org": "prism-oncology",
  "repository": "prism-oncology/stargazer-map",
- "generated_at": "2026-11-16T12:44:29+00:00",
+ "generated_at": "2026-11-23T14:37:49+00:00",
  "repos": [
   {
    "repo": "sopa",
@@ -21,9 +21,9 @@
    "description": "Graph-based foundation model for spatial transcriptomics data. Zero-shot spatial domain inference, batch-effect correction, and many other features.",
    "language": "Python",
    "archived": false,
-   "star_count": 165,
-   "stargazers": 165,
-   "located": 88,
+   "star_count": 167,
+   "stargazers": 167,
+   "located": 89,
    "error": null,
    "countries": 21
   },
@@ -57,11 +57,11 @@
    "description": "[NeurIPS26] Scaling Multi-Teacher Distillation for Digital Pathology",
    "language": "Python",
    "archived": false,
-   "star_count": 13,
-   "stargazers": 13,
-   "located": 8,
+   "star_count": 14,
+   "stargazers": 14,
+   "located": 9,
    "error": null,
-   "countries": 5
+   "countries": 6
   },
   {
    "repo": "ALHENA",
@@ -161,9 +161,9 @@
   }
  ],
  "overall": {
-  "stargazers": 479,
-  "with_location": 256,
-  "located": 252,
+  "stargazers": 482,
+  "with_location": 258,
+  "located": 254,
   "countries": 32
  }
 }
