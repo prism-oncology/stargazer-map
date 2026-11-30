@@ -1,7 +1,7 @@
 {
  "org": "prism-oncology",
  "repository": "prism-oncology/stargazer-map",
- "generated_at": "2026-11-23T14:37:49+00:00",
+ "generated_at": "2026-11-30T15:25:56+00:00",
  "repos": [
   {
    "repo": "sopa",
@@ -23,7 +23,7 @@
    "archived": false,
    "star_count": 167,
    "stargazers": 167,
-   "located": 89,
+   "located": 88,
    "error": null,
    "countries": 21
   },
@@ -57,9 +57,9 @@
    "description": "[NeurIPS26] Scaling Multi-Teacher Distillation for Digital Pathology",
    "language": "Python",
    "archived": false,
-   "star_count": 14,
-   "stargazers": 14,
-   "located": 9,
+   "star_count": 15,
+   "stargazers": 15,
+   "located": 10,
    "error": null,
    "countries": 6
   },
@@ -161,7 +161,7 @@
   }
  ],
  "overall": {
-  "stargazers": 482,
+  "stargazers": 483,
   "with_location": 258,
   "located": 254,
   "countries": 32

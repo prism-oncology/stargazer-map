@@ -2,8 +2,8 @@
  "repo": "_all",
  "url": "https://github.com/prism-oncology",
  "description": "Unique stargazers across all prism-oncology repositories",
- "generated_at": "2026-11-23T14:37:49+00:00",
- "stargazers": 482,
+ "generated_at": "2026-11-30T15:25:56+00:00",
+ "stargazers": 483,
  "with_location": 258,
  "located": 254,
  "places": [
@@ -115,13 +115,6 @@
    "count": 4
   },
   {
-   "lat": 30.249,
-   "lon": 120.205,
-   "label": "Hangzhou City, China",
-   "country": "CN",
-   "count": 4
-  },
-  {
    "lat": 48.208,
    "lon": 16.373,
    "label": "Vienna, Austria",
@@ -142,6 +135,13 @@
    "country": "DE",
    "count": 3,
    "country_only": true
+  },
+  {
+   "lat": 30.249,
+   "lon": 120.205,
+   "label": "Hangzhou City, China",
+   "country": "CN",
+   "count": 3
   },
   {
    "lat": 31.231,
@@ -277,6 +277,13 @@
    "lon": 3.725,
    "label": "Ghent, Belgium",
    "country": "BE",
+   "count": 2
+  },
+  {
+   "lat": 22.545,
+   "lon": 114.055,
+   "label": "Shenzhen, China",
+   "country": "CN",
    "count": 2
   },
   {
@@ -695,13 +702,6 @@
    "lon": -122.674,
    "label": "Portland, United States",
    "country": "US",
-   "count": 1
-  },
-  {
-   "lat": 22.545,
-   "lon": 114.055,
-   "label": "Shenzhen, China",
-   "country": "CN",
    "count": 1
   },
   {

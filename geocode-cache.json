@@ -1129,6 +1129,14 @@
   "country_code": "CN",
   "level": "city"
  },
+ "shenzhen, china": {
+  "lat": 22.545,
+  "lon": 114.055,
+  "label": "Shenzhen, China",
+  "country": "China",
+  "country_code": "CN",
+  "level": "city"
+ },
  "singapore": {
   "lat": 1.357,
   "lon": 103.819,
