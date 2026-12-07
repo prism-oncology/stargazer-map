@@ -2,7 +2,7 @@
  "repo": "_all",
  "url": "https://github.com/prism-oncology",
  "description": "Unique stargazers across all prism-oncology repositories",
- "generated_at": "2026-11-30T15:25:56+00:00",
+ "generated_at": "2026-12-07T15:19:19+00:00",
  "stargazers": 483,
  "with_location": 258,
  "located": 254,
@@ -79,14 +79,6 @@
    "count": 5
   },
   {
-   "lat": 34.541,
-   "lon": 108.924,
-   "label": "China",
-   "country": "CN",
-   "count": 5,
-   "country_only": true
-  },
-  {
    "lat": 47.604,
    "lon": -122.33,
    "label": "Seattle, United States",
@@ -113,6 +105,14 @@
    "label": "Palo Alto, United States",
    "country": "US",
    "count": 4
+  },
+  {
+   "lat": 34.541,
+   "lon": 108.924,
+   "label": "China",
+   "country": "CN",
+   "count": 4,
+   "country_only": true
   },
   {
    "lat": 48.208,
@@ -298,6 +298,13 @@
    "lon": -46.633,
    "label": "São Paulo, Brazil",
    "country": "BR",
+   "count": 2
+  },
+  {
+   "lat": 45.022,
+   "lon": 4.322,
+   "label": "Mars, France",
+   "country": "FR",
    "count": 2
   },
   {
@@ -853,13 +860,6 @@
    "count": 1
   },
   {
-   "lat": 45.022,
-   "lon": 4.322,
-   "label": "Mars, France",
-   "country": "FR",
-   "count": 1
-  },
-  {
    "lat": 0.279,
    "lon": 37.516,
    "label": "Kenya",
@@ -933,16 +933,16 @@
   {
    "code": "CN",
    "name": "China",
-   "count": 39
-  },
-  {
-   "code": "DE",
-   "name": "Germany",
-   "count": 27
+   "count": 38
   },
   {
    "code": "FR",
    "name": "France",
+   "count": 28
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
    "count": 27
   },
   {
