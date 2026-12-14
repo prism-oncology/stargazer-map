@@ -2,10 +2,10 @@
  "repo": "_all",
  "url": "https://github.com/prism-oncology",
  "description": "Unique stargazers across all prism-oncology repositories",
- "generated_at": "2026-12-07T15:19:19+00:00",
- "stargazers": 483,
- "with_location": 258,
- "located": 254,
+ "generated_at": "2026-12-14T04:28:54+00:00",
+ "stargazers": 484,
+ "with_location": 259,
+ "located": 255,
  "places": [
   {
    "lat": 48.853,
@@ -163,6 +163,14 @@
    "label": "Cambridge, United Kingdom",
    "country": "GB",
    "count": 3
+  },
+  {
+   "lat": 55.67,
+   "lon": 10.333,
+   "label": "Denmark",
+   "country": "DK",
+   "count": 2,
+   "country_only": true
   },
   {
    "lat": 50.087,
@@ -676,14 +684,6 @@
    "count": 1
   },
   {
-   "lat": 55.67,
-   "lon": 10.333,
-   "label": "Denmark",
-   "country": "DK",
-   "count": 1,
-   "country_only": true
-  },
-  {
    "lat": 49.589,
    "lon": 10.981,
    "label": "Erlangen, Germany",
@@ -991,6 +991,11 @@
    "count": 4
   },
   {
+   "code": "DK",
+   "name": "Denmark",
+   "count": 3
+  },
+  {
    "code": "NL",
    "name": "Netherlands",
    "count": 3
@@ -1003,11 +1008,6 @@
   {
    "code": "NO",
    "name": "Norway",
-   "count": 2
-  },
-  {
-   "code": "DK",
-   "name": "Denmark",
    "count": 2
   },
   {

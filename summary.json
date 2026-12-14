@@ -1,7 +1,7 @@
 {
  "org": "prism-oncology",
  "repository": "prism-oncology/stargazer-map",
- "generated_at": "2026-12-07T15:19:19+00:00",
+ "generated_at": "2026-12-14T04:28:54+00:00",
  "repos": [
   {
    "repo": "sopa",
@@ -9,9 +9,9 @@
    "description": "Technology-invariant pipeline for spatial omics analysis that scales to millions of cells (Xenium / Visium HD / MERSCOPE / CosMx / PhenoCycler / MACSima / etc.)",
    "language": "Python",
    "archived": false,
-   "star_count": 299,
-   "stargazers": 298,
-   "located": 163,
+   "star_count": 300,
+   "stargazers": 299,
+   "located": 164,
    "error": null,
    "countries": 27
   },
@@ -161,9 +161,9 @@
   }
  ],
  "overall": {
-  "stargazers": 483,
-  "with_location": 258,
-  "located": 254,
+  "stargazers": 484,
+  "with_location": 259,
+  "located": 255,
   "countries": 32
  }
 }
